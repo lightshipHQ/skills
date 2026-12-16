@@ -3,9 +3,9 @@ name: otlp-setup
 description: Use when setting up or troubleshooting trace ingestion into LightShip through its OTLP/HTTP endpoint, including authentication, trace payloads, span identities, and ingestion results.
 ---
 
-# Send traces to LightShip
+# Send traces to Lightship
 
-LightShip helps monitor agent behaviour using agents OTEL data. 
+[Open trace setup in Lightship](https://app.lightship.sh/app/onboarding#telemetry) to find your OTLP endpoint and create an API key.
 
 Configure trace ingestion using the supplied LightShip endpoint and API key. Send a valid OTLP request and inspect the received trace before reporting successful ingestion.
 
